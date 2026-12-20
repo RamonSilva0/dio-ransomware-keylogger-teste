@@ -1,0 +1,27 @@
+
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Configurações locais do VS Code
+.vscode/
+
+# Chaves criptográficas
+*.key
+
+# Registros locais
+log.txt
+
+# Arquivos com credenciais e segredos
+.env
+.env.*
+*.pem
+*.p12
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Arquivos temporários
+*.tmp
+*.bak
